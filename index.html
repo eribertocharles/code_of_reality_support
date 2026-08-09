@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Code of Reality</title>
+<meta name="description" content="Support, requirements, and troubleshooting for Code of Reality, a LiDAR room-scanning app for iPhone.">
+<style>
+  :root {
+    --ground: #FBFCFB;
+    --text: #161A16;
+    --muted: #5A645A;
+    --accent: #0E7A38;
+    --rule: #DDE4DD;
+    --card: #F2F5F2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #0A0C0A;
+      --text: #D8E0D8;
+      --muted: #8A968A;
+      --accent: #3FE07A;
+      --rule: #1E2A1E;
+      --card: #101410;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  main {
+    max-width: 36rem;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 5rem;
+  }
+  .eyebrow {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 0.75rem;
+  }
+  h1 {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 1.75rem;
+    line-height: 1.2;
+    font-weight: 600;
+    margin: 0 0 1rem;
+    text-wrap: balance;
+  }
+  .intro {
+    color: var(--muted);
+    margin: 0 0 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  h2 {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin: 2.75rem 0 0.75rem;
+    text-wrap: balance;
+  }
+  h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 1.5rem 0 0.35rem;
+  }
+  p { margin: 0 0 1.1rem; }
+  ul, ol { margin: 0 0 1.1rem; padding-left: 1.25rem; }
+  li { margin-bottom: 0.5rem; }
+  strong { font-weight: 600; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  .req {
+    background: var(--card);
+    border-left: 2px solid var(--accent);
+    padding: 1.25rem 1.25rem 0.4rem;
+    border-radius: 0 4px 4px 0;
+  }
+  .req ul { margin-bottom: 0.85rem; }
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Code of Reality</p>
+  <h1>Support</h1>
+  <p class="intro">Code of Reality scans the room you are standing in and runs falling code
+  down its real walls, floor, and furniture. The rain is not a flat overlay — it lands on
+  the actual shape of the room, in the room's own colors.</p>
+
+  <h2>Requirements</h2>
+  <div class="req">
+    <ul>
+      <li>iPhone with a <strong>LiDAR scanner</strong> (iPhone 12 Pro / Pro Max or later Pro models)</li>
+      <li><strong>iOS 26.5</strong> or later</li>
+    </ul>
+    <p>The LiDAR sensor is required. Without it the app has no way to measure the room, so
+    non-Pro iPhones and iPads are not supported.</p>
+  </div>
+
+  <h2>Getting started</h2>
+  <ol>
+    <li>Open the app and point the phone at the room.</li>
+    <li>Walk slowly. Sweep across walls, the floor, and furniture — the more surface you
+        cover, the more the rain has to fall on.</li>
+    <li>Tap <strong>Save</strong> when the room looks right.</li>
+  </ol>
+  <p>Saved scans appear in the gallery, and you can reopen one any time to walk back into it.</p>
+
+  <h2>The views</h2>
+  <p>The button on the control bar cycles between three ways of seeing the same scan:</p>
+  <ul>
+    <li><strong>Rain</strong> — the digital rain falling on the room</li>
+    <li><strong>Mesh</strong> — the raw scanned surface as a wireframe</li>
+    <li><strong>Point cloud</strong> — the individual measured points</li>
+  </ul>
+
+  <h2>Night Mode</h2>
+  <p>In a dark room the camera cannot track well on its own. Night Mode uses the LiDAR
+  sensor and the phone's motion sensors to keep going when there is not enough light. It
+  turns on when the app detects the room is too dark.</p>
+
+  <h2>Sharing a scan</h2>
+  <p>From the gallery, open the menu on any scan:</p>
+  <ul>
+    <li><strong>Share Image</strong> — a picture of the scene</li>
+    <li><strong>Share 3D Model</strong> — a USDZ file</li>
+  </ul>
+  <p>USDZ files open natively on iPhone, iPad, and Mac. Someone you send one to can tap it
+  and look around the room you scanned, no app required. It works well over Messages, Mail,
+  and AirDrop. Note that a scan of your home is a model of your home — send it with that in
+  mind.</p>
+
+  <h2>Troubleshooting</h2>
+
+  <h3>The scan is patchy or full of holes</h3>
+  <p>Move slower and stay one to three feet back from surfaces. LiDAR has limited range, and
+  very dark, glossy, or transparent surfaces — windows, mirrors, TV screens — reflect poorly
+  and may not register.</p>
+
+  <h3>Tracking drifts or the room jumps</h3>
+  <p>Rapid movement or a featureless white wall can lose tracking. Slow down and sweep across
+  something with visible detail.</p>
+
+  <h3>The rain will not appear</h3>
+  <p>Rain needs scanned surface to land on. Sweep the phone around for a few more seconds.</p>
+
+  <h3>A scan did not save</h3>
+  <p>Check that the phone has free storage — scans of large rooms can be sizable.</p>
+
+  <h2>Contact</h2>
+  <p>Bug reports, questions, and feedback:<br>
+  <a href="mailto:charles.atreides@proton.me">charles.atreides@proton.me</a></p>
+  <p>When reporting a problem, it helps to include your iPhone model, your iOS version, and
+  what you were doing when it happened.</p>
+
+  <footer>Code of Reality — support, last updated August 9, 2026.</footer>
+</main>
+</body>
+</html>
