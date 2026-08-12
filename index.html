@@ -107,7 +107,7 @@
   <div class="req">
     <ul>
       <li>iPhone with a <strong>LiDAR scanner</strong> (iPhone 12 Pro / Pro Max or later Pro models)</li>
-      <li><strong>iOS 26.5</strong> or later</li>
+      <li><strong>iOS 17</strong> or later</li>
     </ul>
     <p>The LiDAR sensor is required. Without it the app has no way to measure the room, so
     non-Pro iPhones and iPads are not supported.</p>
@@ -118,33 +118,45 @@
     <li>Open the app and point the phone at the room.</li>
     <li>Walk slowly. Sweep across walls, the floor, and furniture — the more surface you
         cover, the more the rain has to fall on.</li>
-    <li>Tap <strong>Save</strong> when the room looks right.</li>
+    <li>There is nothing to tap to save. A scan saves itself when you leave it, and ends on
+        its own after <strong>three minutes</strong> — quality is at its best early, so
+        stopping there means every scan you keep is a good one.</li>
   </ol>
-  <p>Saved scans appear in the gallery, and you can reopen one any time to walk back into it.</p>
+  <p>Saved scans appear in Scenes, where you can reopen one any time to fly through it, rename
+  it, or delete it. <strong>Resume Scanning</strong> reopens a scan in the room it came from
+  and keeps adding to it — point the phone roughly where you started so it can recognise the
+  room again.</p>
 
   <h2>The views</h2>
-  <p>The button on the control bar cycles between three ways of seeing the same scan:</p>
+  <p>The button on the control bar cycles between four ways of seeing the same scan, and the
+  same four are listed in Settings:</p>
   <ul>
     <li><strong>Rain</strong> — the digital rain falling on the room</li>
     <li><strong>Mesh</strong> — the raw scanned surface as a wireframe</li>
     <li><strong>Point cloud</strong> — the individual measured points</li>
+    <li><strong>Live Depth</strong> — what the scanner sees right now, including anything
+        moving. Live capture only, so it is not offered when you are looking at a saved
+        scan.</li>
   </ul>
 
   <h2>Night Mode</h2>
   <p>In a dark room the camera cannot track well on its own. Night Mode uses the LiDAR
-  sensor and the phone's motion sensors to keep going when there is not enough light. It
-  turns on when the app detects the room is too dark.</p>
+  sensor and the phone's motion sensors to keep going when there is not enough light.</p>
+  <p>Turn it on yourself in <strong>Settings</strong> — it is off by default and never
+  switches on by itself. Because nothing is mapped against the world while it runs, the rain
+  anchors to which way you are facing rather than where you are standing, and <strong>Night
+  Mode sessions are not saved to Scenes</strong>.</p>
 
   <h2>Sharing a scan</h2>
   <p>From the gallery, open the menu on any scan:</p>
   <ul>
     <li><strong>Share Image</strong> — a picture of the scene</li>
-    <li><strong>Share 3D Model</strong> — a USDZ file</li>
+    <li><strong>Share Video</strong> — a nine-second flight around the scanned room</li>
   </ul>
-  <p>USDZ files open natively on iPhone, iPad, and Mac. Someone you send one to can tap it
-  and look around the room you scanned, no app required. It works well over Messages, Mail,
-  and AirDrop. Note that a scan of your home is a model of your home — send it with that in
-  mind.</p>
+  <p>Both hand the file to the standard iOS share sheet, so it goes wherever you choose —
+  Messages, Mail, AirDrop, Files, or your photo library. The video takes a few seconds to
+  render before the share sheet appears. Note that a scan of your home is a picture of your
+  home; send it with that in mind.</p>
 
   <h2>Troubleshooting</h2>
 
@@ -163,13 +175,17 @@
   <h3>A scan did not save</h3>
   <p>Check that the phone has free storage — scans of large rooms can be sizable.</p>
 
+  <h3>The rain thinned out partway through</h3>
+  <p>The app watches how warm the phone is getting and eases the amount of code back to keep
+  the motion smooth. Letting the phone cool brings it back.</p>
+
   <h2>Contact</h2>
   <p>Bug reports, questions, and feedback:<br>
   <a href="mailto:charles.atreides@proton.me">charles.atreides@proton.me</a></p>
   <p>When reporting a problem, it helps to include your iPhone model, your iOS version, and
   what you were doing when it happened.</p>
 
-  <footer>Code of Reality — support, last updated August 9, 2026.</footer>
+  <footer>Code of Reality — support, last updated August 11, 2026.</footer>
 </main>
 </body>
 </html>
